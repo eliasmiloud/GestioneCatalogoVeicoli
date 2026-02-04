@@ -1,0 +1,12 @@
+server:
+  port: 9000
+spring: 
+  application: 
+    name: PiattaformaGestioneVeicoli
+  datasource:
+    url: jdbc:mysql://localhost:3309/space_missions
+    username: root
+    password: pippo
+    driver-class-name: com.mysql.cj.jdbc.Driver     
+
+  
